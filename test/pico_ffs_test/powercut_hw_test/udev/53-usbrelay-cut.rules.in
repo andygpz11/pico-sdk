@@ -1,0 +1,3 @@
+# Cut every ffs rig board whenever the relay board appears: it powers up with every relay off.
+# Install with @RIG_USER@ and @RIG_DIR@ filled in (see ../README.md).
+SUBSYSTEM=="hidraw", ACTION=="add", ATTRS{idVendor}=="16c0", ATTRS{idProduct}=="05df", RUN+="/usr/bin/systemd-run --no-block --uid=@RIG_USER@ --gid=@RIG_USER@ @RIG_DIR@/cut_on_boot.sh plug"

@@ -1,0 +1,12 @@
+# Firmware for the real-hardware power-cut rig, built with its own CMake project (see README.md);
+# not built by Bazel.
+filegroup(
+    name = "unsupported_tests",
+    srcs = [
+        "dut/ffs_rig_dut.c",
+        "dut/ffs_swap_timing.c",
+        "dut/flash_cut_drift.c",
+        "dut/flash_read_stress.c",
+        "dut/flash_rw_stress.c",
+    ],
+)

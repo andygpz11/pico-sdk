@@ -1,0 +1,14 @@
+# This rig's settings, read by its scripts. Copy to rig.conf (not tracked) and fill in.
+
+# Serial numbers of the Debug Probes wired to each board: see ls /dev/serial/by-id/
+PICO_PROBE=
+PICO2_PROBE=
+
+# The relays wired to each board's power and BOOTSEL (TP6); any relays will do
+PICO_RELAY=1
+PICO2_RELAY=2
+PICO_BOOTSEL_RELAY=3
+PICO2_BOOTSEL_RELAY=4
+
+# Where cut_on_boot.sh, chain.sh and timing_run.sh write their logs
+RIG_LOG_DIR=$HOME/ffs-rig-logs
